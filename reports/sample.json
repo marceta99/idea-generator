@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "group": "penzioneri",
+  "subsegment": "",
+  "series_day": 1,
+  "series_days": 3,
+  "ideas": [
+    {
+      "title": "Podsetnik za lekove sa slikom",
+      "problem": "Stariji ljudi zaboravljaju koje tablete su popili i često dupliraju ili preskaču doze, a deca ne mogu da ih proveravaju na daljinu.",
+      "existing_solutions": "Medisafe – nudi podsetnike i praćenje doza, fali mu jednostavan ekran na srpskom i obaveštenje porodici; MyTherapy – slično, preopterećen podešavanjima",
+      "our_solution": "Aplikacija sa jednim velikim dugmetom „Popio sam“ i fotografijom svake tablete; porodica dobija obaveštenje ako doza izostane. Razlikuje se jer je napravljena za 70+ i na srpskom.",
+      "sources": ["https://www.reddit.com/r/eldercare/comments/abc123", "https://forum.example.rs/teme/lekovi-podsetnik"],
+      "difficulty": 4,
+      "success": 7,
+      "success_reason": "Jasan bol, porodica koja plaća je spremna na pretplatu.",
+      "independent_hits": 3
+    },
+    {
+      "title": "Penzionerski pregled popusta",
+      "problem": "Penzioneri ne znaju koje sve popuste i beneficije imaju (javni prevoz, apoteke, banje) pa ih većina ne koristi.",
+      "existing_solutions": "Sajtovi opština – spisak popusta u PDF-u, fali pretraga po lokaciji i ažurnost",
+      "our_solution": "Mapa popusta u blizini sa filterom po godinama i kartici; korisnici sami dodaju i potvrđuju ponude.",
+      "sources": ["https://www.reddit.com/r/serbia/comments/def456", "https://www.facebook.com/groups/penzioneri-srbije"],
+      "difficulty": 6,
+      "success": 5,
+      "success_reason": "Teško je održavati podatke ažurnim, a monetizacija je nejasna.",
+      "independent_hits": 2
+    },
+    {
+      "title": "Šetnja u društvu",
+      "problem": "Penzioneri koji žive sami osećaju usamljenost i nemaju s kim da se šetaju ili vežbaju u komšiluku.",
+      "existing_solutions": "Meetup – opšte grupe, fali fokus na 65+ i redovne kratke aktivnosti; Facebook grupe – haotične, bez rasporeda",
+      "our_solution": "Aplikacija koja spaja ljude iz istog kraja za dnevne šetnje u fiksno vreme, sa velikim fontom i jednostavnim prijavljivanjem.",
+      "sources": ["https://www.reddit.com/r/loneliness/comments/ghi789"],
+      "difficulty": 7,
+      "success": 6,
+      "success_reason": "Stvaran problem, ali je potrebna kritična masa korisnika u svakom kraju.",
+      "independent_hits": 2
+    }
+  ],
+  "rejected": [
+    {"title": "Digitalni dnevnik pritiska", "reason": "Već postoji mnogo besplatnih aplikacija i niko se ne žali da im nešto fali."}
+  ],
+  "recommendation": "Kreni od podsetnika za lekove: najjasniji bol i najlakša naplata, a MVP je moguć za nekoliko nedelja."
+}

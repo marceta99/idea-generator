@@ -1,0 +1,10 @@
+# Personal data: stays local, never committed
+.env
+config.md
+plan-idea-generator.md
+reports/*
+!reports/sample.json
+groups/*
+!groups/_template/
+.claude/*
+!.claude/skills/
